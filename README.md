@@ -1,5 +1,7 @@
 # 📄 Doc Ingestion Pipeline
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-doc--ingestion--pipeline.vercel.app-00e5ff?style=for-the-badge&logo=vercel&logoColor=black)](https://doc-ingestion-pipeline.vercel.app) [![Built by Ramon Cortez](https://img.shields.io/badge/Built%20by-Ramon%20Cortez-00ff9d?style=for-the-badge)](https://linkedin.com/in/ramon-cortez-a227a2112)
+
 **Turn messy files into structured, token-ready data for downstream LLM pipelines.**
 
 🔗 **[Live Demo →](https://doc-ingestion-pipeline.vercel.app)**
