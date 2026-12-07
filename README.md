@@ -4,9 +4,6 @@
 
 **Turn messy files into structured, token-ready data for downstream LLM pipelines.**
 
-🔗 **[Live Demo →](https://doc-ingestion-pipeline.vercel.app)**
-
-> Deployed at `doc-ingestion-pipeline.vercel.app`
 
 ---
 
