@@ -4,6 +4,8 @@
 
 🔗 **[Live Demo →](https://doc-ingestion-pipeline.vercel.app)**
 
+> Deployed at `doc-ingestion-pipeline.vercel.app`
+
 ---
 
 ## What It Does
